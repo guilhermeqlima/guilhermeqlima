@@ -82,14 +82,18 @@
   • Integração com AWS S3 para armazenamento de arquivos.<br>
   <br>
   <strong>Tecnologias:</strong> Java, Spring Boot, MySQL, JWT, AWS S3 e JUnit.
+  <br><br>
+  <a href="https://github.com/One-Pilates">
+    Visualizar organização e projeto
+  </a>
 </p>
 
 <h3 align="left">⚽ FuteVibes – Meu Primeiro Projeto</h3>
 
 <p align="left">
-  O FuteVibes foi o primeiro projeto que desenvolvi na minha trajetória na programação e é um projeto pelo qual tenho um carinho especial.
+  O FuteVibes foi o primeiro projeto que desenvolvi na minha trajetória na programação e é um projeto pelo qual guardo um carinho especial.
   <br><br>
-  Foi o ponto de partida da minha experiência prática com desenvolvimento de software, contribuindo para meu aprendizado e despertando ainda mais meu interesse pela área.
+  Foi meu primeiro contato com o desenvolvimento de software na prática, representando o início de uma jornada de muito aprendizado, desafios e evolução na área de tecnologia.
   <br><br>
   <a href="https://github.com/guilhermeqlima/Projeto-FuteVibes">
     Visualizar repositório
