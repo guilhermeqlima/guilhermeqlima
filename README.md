@@ -84,28 +84,12 @@
   <strong>Tecnologias:</strong> Java, Spring Boot, MySQL, JWT, AWS S3 e JUnit.
 </p>
 
-<h3 align="left">💰 Sistema de Planejamento Financeiro</h3>
+<h3 align="left">⚽ FuteVibes – Meu Primeiro Projeto</h3>
 
 <p align="left">
-  Aplicação web voltada ao gerenciamento financeiro pessoal e familiar.
+  O FuteVibes foi o primeiro projeto que desenvolvi na minha trajetória na programação e é um projeto pelo qual tenho um carinho especial.
   <br><br>
-  • Gerenciamento de receitas e despesas.<br>
-  • Planejamento financeiro mensal.<br>
-  • Controle de parcelas.<br>
-  • Acompanhamento de investimentos.<br>
-  • Desenvolvimento de API REST com Spring Boot.<br>
-  <br>
-  <strong>Tecnologias:</strong> Java 21, Spring Boot, MySQL, JavaScript, HTML e CSS.
-  <br><br>
-  <a href="https://github.com/guilhermeqlima/Sistema-de-Planejamento-Financeiro">
-    Visualizar repositório
-  </a>
-</p>
-
-<h3 align="left">⚽ FuteVibes</h3>
-
-<p align="left">
-  Projeto acadêmico de desenvolvimento de software.
+  Foi o ponto de partida da minha experiência prática com desenvolvimento de software, contribuindo para meu aprendizado e despertando ainda mais meu interesse pela área.
   <br><br>
   <a href="https://github.com/guilhermeqlima/Projeto-FuteVibes">
     Visualizar repositório
